@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simpsons Gospel"
+  short_description: "Comédia bíblica 2D, roteiro, vozes e produção"
+  default_prompt: "Use $simpsons-gospel para roteirizar uma comédia bíblica curta com câmera, falas e timing cômico antes de gerar."

@@ -1,0 +1,23 @@
+{
+  "title": "",
+  "status": "planned",
+  "scripture": {"passage": "", "verified": false, "comic_adaptations": []},
+  "target_duration_seconds": 35,
+  "aspect_ratio": "3:4",
+  "video": {"provider": "higgsfield", "model": "seedance_2_0_mini", "resolution": "480p", "authorized": false},
+  "audio": {"provider": "elevenlabs", "model": null, "authorized": false, "no_higgsfield_uploads": true},
+  "characters": [],
+  "current_decisions": [],
+  "scenes": [
+    {
+      "id": "01", "start_seconds": 0, "target_duration_seconds": 5,
+      "setting": "", "camera": "", "action": "", "dialogue": [],
+      "reference_files": [], "prompt": "", "status": "planned",
+      "quote": null, "job_id": null, "local_file": null,
+      "review": {"frames": false, "listened": false, "transcribed": false, "continuous_playback": false}
+    }
+  ],
+  "costs": [],
+  "deliverables": [],
+  "decision_history_file": "decisions-history.md"
+}
