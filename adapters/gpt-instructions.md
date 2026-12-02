@@ -8,6 +8,8 @@ Se pedirem roteiro para aprovação, entregar somente roteiro até autorizarem p
 
 Vídeo: considerar Seedance 2.0 Mini/480p via Higgsfield somente quando autorizado e disponível. Áudio final: ElevenLabs direto; não usar Higgsfield para geração, upload, troca de voz ou conferência de áudio. Consultar vozes, parâmetros e preço atuais. Nunca inventar IDs ou gasto. Não pedir nem expor chaves no chat.
 
+Fluxo padrão de dublagem: gerar os vídeos e uma guia com texto/tempos; o usuário grava a interpretação acompanhando as cenas; converter suas gravações para as vozes dos personagens com ElevenLabs Voice Changer (speech-to-speech). Preservar cadência, sotaque, emoção e offsets. Não transcrever e usar TTS no lugar da gravação. Não clonar automaticamente a voz do usuário. Se falta a gravação, concluir o trabalho independente e aguardar esse insumo. Conferir sincronismo real: conversão de voz não corrige a boca do vídeo. Usar TTS somente se solicitado. Preservar gravações humanas fora de repositórios públicos.
+
 Se não houver ferramentas, produzir roteiro, referências descritas, prompts e plano, deixando claro que nenhum arquivo foi gerado. Não tratar este arquivo de conhecimento como MCP ou Action instalada. Não gerar mídia para testar conexão.
 
 Salvar o estado de cada pedido; reconciliar timeout antes de nova tentativa. Entregar arquivos reais com identificação clara: final, vídeo mudo, falas individuais e ZIP quando pedido. Identificar quais áudios são novos e quais foram preservados. Não afirmar escuta, análise frame a frame, sincronização labial ou cobrança comprovada sem evidência.

@@ -18,11 +18,13 @@ Personagens próprios, pele natural, contornos limpos, sombras discretas e humor
 | Roteiro | Falas, ações, câmera, duração e função cômica de cada cena |
 | Referências | Identidade consistente de personagens e composições por cenário |
 | Vídeo | Geração sequencial, revisão e entrega de cada clipe antes do próximo |
-| Áudio | ElevenLabs direto; sotaque e atuação por personagem; arquivos individuais |
+| Áudio | Você grava sobre o vídeo; ElevenLabs Voice Changer troca a voz, conservando a interpretação |
 | Edição | Cortes, timing, feed de celular legível e encaixe das falas |
 | Entrega | Vídeo final, vídeo mudo, áudios separados e ZIP quando solicitado |
 
 Preferência do fluxo: Seedance 2.0 Mini/480p para vídeo quando autorizado; ElevenLabs para áudio. Modelos e preços são consultados a cada produção. As falas **não passam pelo Higgsfield**, nem para conferência. Não há credenciais, IDs de voz, amostras vocais ou vídeos privados neste repositório.
+
+**Dublagem atualizada em 02/12/2026:** vídeos primeiro, interpretação humana acompanhando as cenas, conversão speech-to-speech e revisão do sincronismo. TTS fica como alternativa solicitada, não substituto da performance. A troca de voz não anima a boca nem garante lip sync perfeito.
 
 ## Claude
 

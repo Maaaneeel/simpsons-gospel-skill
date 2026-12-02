@@ -5,13 +5,14 @@
   "target_duration_seconds": 35,
   "aspect_ratio": "3:4",
   "video": {"provider": "higgsfield", "model": "seedance_2_0_mini", "resolution": "480p", "authorized": false},
-  "audio": {"provider": "elevenlabs", "model": null, "authorized": false, "no_higgsfield_uploads": true},
+  "audio": {"provider": "elevenlabs", "mode": "voice_conversion", "performance_source": "user_recorded_to_video", "model": null, "authorized": false, "no_higgsfield_uploads": true},
   "characters": [],
   "current_decisions": [],
   "scenes": [
     {
       "id": "01", "start_seconds": 0, "target_duration_seconds": 5,
       "setting": "", "camera": "", "action": "", "dialogue": [],
+      "dubbing": {"status": "waiting_for_video", "source_audio_file": null, "target_voice_id": null, "timeline_start_seconds": null, "source_offset_seconds": null, "source_duration_seconds": null, "converted_duration_seconds": null, "converted_audio_file": null, "lip_sync_reviewed": false},
       "reference_files": [], "prompt": "", "status": "planned",
       "quote": null, "job_id": null, "local_file": null,
       "review": {"frames": false, "listened": false, "transcribed": false, "continuous_playback": false}

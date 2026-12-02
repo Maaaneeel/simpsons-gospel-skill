@@ -14,6 +14,7 @@ Transforme uma história bíblica em uma pequena sitcom animada com personagens 
 - Sempre apresentar duração, cenário, fala literal, ação corporal, câmera e som em cada cena. Dizer de onde a câmera olha, o que enquadra, quando corta e por quê.
 - O pedido atual determina duração, proporção e ferramenta. Ponto de partida econômico: clipes de aproximadamente 5s em 480p. O piloto de João tem 35s e proporção 3:4; esses valores não são obrigatórios para outros episódios.
 - Vídeo: preferência de trabalho Seedance 2.0 Mini pelo Higgsfield, se disponível e permitido na sessão. Áudio final: ElevenLabs direto. Não enviar falas, referências vocais ou cópias de conferência ao Higgsfield. Se o usuário vetar outro provedor, respeitar o veto em todo o escopo indicado.
+- Dublagem padrão, atualizada em 02/12/2026: gerar os vídeos; o usuário grava a interpretação acompanhando cada cena; converter essa gravação para a voz do personagem no **ElevenLabs Voice Changer (speech-to-speech)**. A atuação, cadência, sotaque e pausas vêm da gravação humana. Não substituir por TTS a partir da transcrição nem clonar automaticamente a voz do usuário.
 - Sem legendas de fala por padrão. Interface de rede social, quando pedida, é uma camada de edição legível, não texto desenhado pelo modelo de vídeo.
 
 ## Roteamento
@@ -32,10 +33,11 @@ Leia apenas o necessário para a etapa atual:
 1. Recuperar roteiro, decisões atuais e arquivos existentes. Resolver instruções contraditórias pela versão mais recente, preservando o histórico fora da especificação vigente.
 2. Propor roteiro filmável. Se o usuário pedir aprovação antes de gerar, entregar o roteiro e aguardar. Se já autorizou a produção, não criar nova confirmação obrigatória.
 3. Criar as referências autonomamente com os meios autorizados. Fixar personagem, roupa, pele e cenário. Conferir antes de multiplicar clipes.
-4. Para uma produção nova com diálogo, preparar a voz e medir sua duração antes do vídeo quando o modelo permitir usá-la como referência. Referência de áudio não garante sincronização labial; registrar a limitação.
+4. Planejar as janelas de fala e gerar uma guia de dublagem com texto e tempos. O roteiro deve caber em fala natural; a voz final será gravada pelo usuário sobre os vídeos gerados. A estratégia anterior de gerar TTS antes do vídeo passa a ser uma alternativa somente quando solicitada.
 5. Gerar **uma cena por vez**, acompanhar o job, salvar, revisar e entregar a cena no chat antes de iniciar a próxima. A entrega intermediária não exige nova aprovação salvo pedido do usuário. Mudança completa de cenário pede outra geração; mudança de ângulo pode ocorrer dentro do clipe.
-6. Montar na ordem do roteiro. Ajustar as pausas à piada, preservar falas aprovadas e revisar os pontos de corte.
-7. Entregar o que foi pedido: episódio, clipes, vídeo mudo, áudios individuais e/ou ZIP organizado. Nunca substituir arquivos aprovados silenciosamente.
+6. Entregar a guia/vídeo para o usuário gravar cada personagem em faixa separada. Quando os áudios chegarem, converter com Voice Changer no ElevenLabs para vozes autorizadas e estáveis por personagem. Preservar o offset e conferir palavras, pausas, duração e sincronismo; não supor que conversão garante lip sync.
+7. Montar na ordem do roteiro. Ajustar as pausas à piada, preservar falas aprovadas e revisar os pontos de corte.
+8. Entregar o que foi pedido: episódio, clipes, vídeo mudo, áudios individuais e/ou ZIP organizado. Nunca substituir arquivos aprovados silenciosamente.
 
 ## Integridade da produção
 

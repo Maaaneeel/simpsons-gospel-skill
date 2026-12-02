@@ -6,6 +6,7 @@ Registro mínimo por cena:
 
 - ID estável, tempo inicial/final, duração alvo e duração real;
 - texto, câmera, cenário, personagens, voz e referência;
+- gravação humana, tomada escolhida, voz de destino, offsets e durações da fonte/saída na conversão speech-to-speech;
 - modelo/provedor/resolução/proporção, prompt e parâmetros;
 - cotação datada e unidade: créditos, caracteres ou moeda;
 - status: planned, quoted, submitting, pending, completed, failed ou submission_unknown;
@@ -16,7 +17,7 @@ IDs e URLs de produção ficam no estado privado, não no pacote público da ski
 
 ## Custos
 
-Contabilizar imagens, clipes, regenerações, TTS, eventual clone, sincronização e upscale separadamente. Cotação não é débito comprovado. Falha não significa cobrança zero nem estorno automático. Não somar créditos de Higgsfield a caracteres de ElevenLabs como se fossem a mesma unidade.
+Contabilizar imagens, clipes, regenerações, conversão de voz, TTS quando solicitado, eventual clone, sincronização e upscale separadamente. Voice Changer pode cobrar pela duração da tomada; consultar a tabela do canal/API escolhido. Cotação não é débito comprovado. Falha não significa cobrança zero nem estorno automático. Não somar créditos de Higgsfield a caracteres de ElevenLabs como se fossem a mesma unidade.
 
 Para estimar um mês:
 
