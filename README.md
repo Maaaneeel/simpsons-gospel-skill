@@ -21,6 +21,13 @@ Personagens próprios, pele natural, contornos limpos, sombras discretas e humor
 | Áudio | Você grava sobre o vídeo; ElevenLabs Voice Changer troca a voz, conservando a interpretação |
 | Edição | Cortes, timing, feed de celular legível e encaixe das falas |
 | Entrega | Vídeo final, vídeo mudo, áudios separados e ZIP quando solicitado |
+| Thumbnails | Capa expressiva com referência visual aprovada, texto grande e composição legível no celular |
+
+## Estilo aprovado de capa
+
+![ERA SÓ UM CAFÉ — referência de estilo aprovada](skills/simpsons-gospel/assets/joao-thumb-aprovada.png)
+
+Referência aprovada em 02/12/2026: close exagerado, objeto narrativo em destaque, fundo roxo, luz dourada, acento ciano e letras brancas/amarelas com contorno preto. A imagem está incluída no ZIP. Para um GPT com arquivos de conhecimento, anexe também esta imagem ao manual para fornecer referência visual. [Direção completa de thumbnails](skills/simpsons-gospel/references/thumbnails.md).
 
 Preferência do fluxo: Seedance 2.0 Mini/480p para vídeo quando autorizado; ElevenLabs para áudio. Modelos e preços são consultados a cada produção. As falas **não passam pelo Higgsfield**, nem para conferência. Não há credenciais, IDs de voz, amostras vocais ou vídeos privados neste repositório.
 

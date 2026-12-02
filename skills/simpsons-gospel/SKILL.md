@@ -1,6 +1,6 @@
 ---
 name: simpsons-gospel
-description: Roteirizar e produzir comédias bíblicas curtas em desenho 2D, com direção de câmera, humor de situação, vozes nordestinas por personagem, referências consistentes, clipes sequenciais e entrega organizada. Usar para o formato Simpsons Gospel e episódios como João em Pátmos, Balaão ou Jonas; não aplicar automaticamente a documentários ou animação infantil.
+description: Roteirizar e produzir comédias bíblicas e do cotidiano gospel em desenho 2D, com câmera, vozes por personagem, clipes sequenciais e thumbnails chamativas no estilo aprovado. Usar para Simpsons Gospel, seus episódios e capas; não aplicar automaticamente a documentários ou animação infantil.
 ---
 
 # Simpsons Gospel
@@ -16,6 +16,7 @@ Transforme uma história bíblica em uma pequena sitcom animada com personagens 
 - Vídeo: preferência de trabalho Seedance 2.0 Mini pelo Higgsfield, se disponível e permitido na sessão. Áudio final: ElevenLabs direto. Não enviar falas, referências vocais ou cópias de conferência ao Higgsfield. Se o usuário vetar outro provedor, respeitar o veto em todo o escopo indicado.
 - Dublagem padrão, atualizada em 02/12/2026: gerar os vídeos; o usuário grava a interpretação acompanhando cada cena; converter essa gravação para a voz do personagem no **ElevenLabs Voice Changer (speech-to-speech)**. A atuação, cadência, sotaque e pausas vêm da gravação humana. Não substituir por TTS a partir da transcrição nem clonar automaticamente a voz do usuário.
 - Sem legendas de fala por padrão. Interface de rede social, quando pedida, é uma camada de edição legível, não texto desenhado pelo modelo de vídeo.
+- Capas: usar o estilo aprovado de “ERA SÓ UM CAFÉ!” — [direção e imagem de referência](references/thumbnails.md). A capa tem close, expressão exagerada, texto grande e contraste mais intenso que o episódio. Não aplicar automaticamente esse acabamento à animação inteira.
 
 ## Roteamento
 
@@ -27,6 +28,7 @@ Leia apenas o necessário para a etapa atual:
 3. **Vozes ou correção de falas:** [audio-elevenlabs.md](references/audio-elevenlabs.md).
 4. **Montagem, revisão e exportação:** [edicao-e-entrega.md](references/edicao-e-entrega.md). O utilitário [media.py](scripts/media.py) exporta vídeo mudo e organiza arquivos locais.
 5. **Retomada, custos e revisões:** [estado-e-custos.md](references/estado-e-custos.md). Inicie pelo [modelo de episódio](templates/episodio.json) e adapte-o.
+6. **Thumb/capa:** abrir a [imagem aprovada](assets/joao-thumb-aprovada.png), ler [thumbnails.md](references/thumbnails.md) e adaptar o [prompt de capa](templates/prompt-thumbnail.md) à piada do episódio.
 
 ## Fluxo de trabalho
 

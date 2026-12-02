@@ -11,7 +11,7 @@ DIST = ROOT / 'dist'
 def main():
     DIST.mkdir(exist_ok=True)
     files = sorted(p for p in SKILL.rglob('*') if p.is_file()
-                   and '__pycache__' not in p.parts and p.suffix in {'.md', '.py', '.json', '.yaml'})
+                   and '__pycache__' not in p.parts and p.suffix in {'.md', '.py', '.json', '.yaml', '.png'})
     with zipfile.ZipFile(DIST / 'simpsons-gospel.zip', 'w', zipfile.ZIP_DEFLATED) as archive:
         for path in files:
             if path.is_symlink():
